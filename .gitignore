@@ -1,0 +1,24 @@
+﻿# Visual Studio
+.vs/
+**/bin/
+**/obj/
+**/*.user
+**/*.suo
+
+# Temporary files
+*.log
+*.tmp
+
+# Database files
+*.mdf
+*.ldf
+
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
